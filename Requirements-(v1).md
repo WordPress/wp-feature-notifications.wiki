@@ -1,10 +1,6 @@
-# **WP Notify  \
-Requirements Document**
-
-## WordPress.org
-
+#WP Notify
+## Requirements Document
 👋
-
 # Contributors List
 
 Whether you’re observing this project, or are planning on actively contributing, please share contact details in the following sheet so everyone knows whos’ involved. 
