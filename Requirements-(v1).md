@@ -1,5 +1,4 @@
-#WP Notify
-## Requirements Document
+# Requirements Document
 👋
 # Contributors List
 
