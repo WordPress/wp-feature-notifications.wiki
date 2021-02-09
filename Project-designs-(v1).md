@@ -1,3 +1,6 @@
-This page will soon be updated with all the latest designs.
+You can view all the project designs in the following Github tickets
 
-For now, you can view them all as [separate Github issues](https://github.com/WordPress/wp-notify/issues?q=is%3Aissue+is%3Aopen+label%3A%22Needs+Design+Feedback%22)
+* [Message data model discussion](https://github.com/WordPress/wp-notify/issues/16)
+* [Design for on-hub notifications in the admin bar](https://github.com/WordPress/wp-notify/issues/23)
+* [Design for the notifications settings page](https://github.com/WordPress/wp-notify/issues/24)
+* [Design for on-page notifications](https://github.com/WordPress/wp-notify/issues/26)
