@@ -10,4 +10,6 @@ We also suggest reading the [requirements analysis](https://github.com/WordPress
 
 Finally, you can take a look at the [open issues](https://github.com/WordPress/wp-notify/issues) and [pull requests](https://github.com/WordPress/wp-notify/pulls) to see if there's something that interests you.
 
+If you would like to join our weekly office hours, we meet every Tuesday at 14:00 UTC in the [#feature-notifications](https://wordpress.slack.com/messages/C2K1C71FE) channel of the [Make WordPress Slack](https://wordpress.slack.com/)
+
  
