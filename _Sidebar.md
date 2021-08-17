@@ -1,5 +1,5 @@
 * [Home](https://github.com/WordPress/wp-notify/wiki/Home)
-    * [Project Docs](https://github.com/WordPress/wp-notify/wiki/Code-contributions/Project_Docs)
+    * [Project Docs](https://github.com/WordPress/wp-notify/wiki/Project_Docs)
         * [Requirements](https://github.com/WordPress/wp-notify/wiki/Requirements-(v1))
         * [Requirements Analysis](https://github.com/WordPress/wp-notify/wiki/Requirements-analysis)        
         * [Project Designs](https://github.com/WordPress/wp-notify/wiki/Project-designs-(v1))
