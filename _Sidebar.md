@@ -5,6 +5,6 @@
         * [Project Designs](https://github.com/WordPress/wp-notify/wiki/Project-designs-(v1))
     * [Developer Documentation](https://github.com/WordPress/wp-notify/wiki/Developer_Documentation)
         * [Code Contributions](https://github.com/WordPress/wp-notify/wiki/Code-contributions)
-        * [Database Schema](https://github.com/WordPress/wp-notify/wiki/Code-contributions)
+        * [Database Schema](https://github.com/WordPress/wp-notify/wiki/Database-Schema)
         * [Internal API Reference](https://github.com/WordPress/wp-notify/wiki/Internal-API-Refernece)
         * [Translations](https://github.com/WordPress/wp-notify/wiki/Translations)
