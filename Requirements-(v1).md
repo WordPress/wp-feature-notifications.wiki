@@ -147,7 +147,7 @@ While we are working to a longer term view of a fully implemented notification s
     1. An admin bar integration that shows notification state.
     2. A hub that shows all notification-type messages chronologically.
 3. For “on-page-type” messages
-    3. A reserved space on the page used to show the message itself.
+    1. A reserved space on the page used to show the message itself.
 4. All the above, dependent on user role/capability.
 
 
