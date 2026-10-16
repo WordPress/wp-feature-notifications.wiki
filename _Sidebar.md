@@ -9,3 +9,4 @@
 	* [Database Schema](https://github.com/WordPress/wp-notify/wiki/Database-Schema)
 	* [Internal API Reference](https://github.com/WordPress/wp-notify/wiki/Internal-API-Reference)
 	* [Translations](https://github.com/WordPress/wp-notify/wiki/Translations)
+* [Release Plans](https://github.com/WordPress/wp-notify/wiki/Release_Plan)
