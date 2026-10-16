@@ -10,3 +10,4 @@
 	* [Internal API Reference](https://github.com/WordPress/wp-notify/wiki/Internal-API-Reference)
 	* [Translations](https://github.com/WordPress/wp-notify/wiki/Translations)
 * [Release Plans](https://github.com/WordPress/wp-notify/wiki/Release_Plan)
+	* [0.3.0](https://github.com/WordPress/wp-notify/wiki/0.3.0)
