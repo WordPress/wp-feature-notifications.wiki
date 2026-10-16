@@ -1,1 +1,1 @@
-* 0.3.0 Release
+* [0.3.0](https://github.com/WordPress/wp-feature-notifications/wiki/0.3.0)
