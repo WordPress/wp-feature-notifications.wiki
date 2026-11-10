@@ -7,6 +7,7 @@
 * [Developer Documentation](https://github.com/WordPress/wp-notify/wiki/Developer_Documentation)
 	* [Code Contributions](https://github.com/WordPress/wp-notify/wiki/Code-contributions)
 	* [Database Schema](https://github.com/WordPress/wp-notify/wiki/Database-Schema)
+	* [Channels](https://github.com/WordPress/wp-feature-notifications/wiki/Channels)
 	* [Internal API Reference](https://github.com/WordPress/wp-notify/wiki/Internal-API-Reference)
 	* [Translations](https://github.com/WordPress/wp-notify/wiki/Translations)
 * [Release Plans](https://github.com/WordPress/wp-notify/wiki/Release_Plan)
