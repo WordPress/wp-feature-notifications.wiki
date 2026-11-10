@@ -2,10 +2,6 @@
 
 ## Current schema (DB version 1)
 
-The current schema is defined in [`includes/database/class-schema.php`](https://github.com/WordPress/wp-feature-notifications/blob/develop/includes/database/class-schema.php) on the `develop` branch. The tables are created on plugin activation by `WP\Notifications\Activator` using `dbDelta()`, and dropped on uninstall by `WP\Notifications\Uninstaller`.
-
-The plugin uses three tables. Each name is prefixed with the site's `$wpdb->prefix`, for example `wp_`. On multisite, each site in the network gets its own set of tables.
-
 ```
  notifications_messages          notifications_queue             notifications_subscriptions
 +----------------------+        +----------------------+        +----------------------+
